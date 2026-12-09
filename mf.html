@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MF Log</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; margin: 0; padding: 2.5rem 1.25rem; text-align: center; background: #fff; color: #111; }
+  h1 { font-size: 1.5rem; font-weight: 600; }
+  #open { display: inline-block; margin-top: 1.5rem; padding: 1rem 2rem; font-size: 1.25rem; font-weight: 600; color: #fff; background: #0a66ff; border-radius: 14px; text-decoration: none; }
+  #open[hidden] { display: none; }
+  #msg { margin-top: 1.5rem; font-size: 1.1rem; color: #b00020; }
+</style>
+</head>
+<body>
+<h1>Logging to MacroFactor…</h1>
+<a id="open" hidden>Open in Shortcuts</a>
+<p id="msg"></p>
+<script src="mf.js"></script>
+</body>
+</html>
